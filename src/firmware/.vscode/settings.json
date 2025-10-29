@@ -1,0 +1,13 @@
+{
+	"files.associations": {
+		"*.jinja": "django-html",
+		"optional": "cpp",
+		"functional": "cpp",
+		"random": "cpp",
+		"fstream": "cpp",
+		"istream": "cpp",
+		"ostream": "cpp",
+		"sstream": "cpp",
+		"streambuf": "cpp"
+	}
+}
